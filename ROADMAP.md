@@ -7,14 +7,14 @@ Construir un instituto personal de matemáticas, investigación científica, fin
 
 ## Estado global
 - Total: 40 proyectos.
-- Resueltos por decisión del propietario: 1 (P01, sin desarrollo).
-- Pendientes: 39.
+- Resueltos por decisión del propietario: 4 (P01–P04; sin entregables verificados en este repositorio).
+- Pendientes: 36.
 - En curso / bloqueados / completados con entregable verificado: 0 registrados.
-- Avance de cierre: 1/40 (2,5 %). No equivale a avance de implementación.
-- Siguiente recomendado: P02; P03 puede integrarse en el laboratorio inaugural.
+- Avance de cierre: 4/40 (10 %). No equivale a avance de implementación.
+- Siguiente recomendado: P05 — Laboratorio de funciones matemáticas.
 
 ## Cómo actualizar este documento
-Estados permitidos: Pendiente, En curso, En revisión, Bloqueado, Completado, Resuelto sin desarrollo. Editar la fila correspondiente, añadir enlace a evidencia o issue cuando exista, recalcular el resumen y registrar el cambio mediante commit. No marcar como completado sin pruebas y documentación; P01 es una excepción explícita del propietario. Los identificadores son permanentes. No hay sincronización automática con Issues.
+Estados permitidos: Pendiente, En curso, En revisión, Bloqueado, Completado, Resuelto sin desarrollo. Editar la fila correspondiente, añadir enlace a evidencia o issue cuando exista, recalcular el resumen y registrar el cambio mediante commit. No marcar como completado sin pruebas y documentación; P01–P04 se cierran por decisión explícita del propietario; no se certifica su implementación. Los identificadores son permanentes. No hay sincronización automática con Issues.
 
 ## Fases y registro de proyectos
 
@@ -27,9 +27,9 @@ Estados permitidos: Pendiente, En curso, En revisión, Bloqueado, Completado, Re
 | ID | Proyecto | Estado | Evidencia / próximo paso |
 |---|---|---|---|
 | P01 | Calculadora matemática en Python | ✅ Resuelto sin desarrollo | Decisión expresa del propietario: no implementar ni reabrir salvo instrucción expresa. |
-| P02 | Motor de representación gráfica de funciones | ⬜ Pendiente | Siguiente recomendado: graficar funciones en Python. |
-| P03 | Simulador de interés compuesto | ⬜ Pendiente | — |
-| P04 | Bitácora científica y repositorio de investigación | ⬜ Pendiente | — |
+| P02 | Motor de representación gráfica de funciones | ✅ Resuelto sin desarrollo | Cierre por decisión del propietario; sin evidencia de desarrollo verificada. |
+| P03 | Simulador de interés compuesto | ✅ Resuelto sin desarrollo | Cierre por decisión del propietario; sin evidencia de desarrollo verificada. |
+| P04 | Bitácora científica y repositorio de investigación | ✅ Resuelto sin desarrollo | Cierre por decisión del propietario; sin evidencia de desarrollo verificada. |
 
 ### Fase 1. Q-Math — Laboratorio matemático
 
@@ -39,7 +39,7 @@ Estados permitidos: Pendiente, En curso, En revisión, Bloqueado, Completado, Re
 
 | ID | Proyecto | Estado | Evidencia / próximo paso |
 |---|---|---|---|
-| P05 | Laboratorio de funciones matemáticas | ⬜ Pendiente | — |
+| P05 | Laboratorio de funciones matemáticas | ⬜ Pendiente | Siguiente proyecto recomendado. |
 | P06 | Motor de cálculo diferencial | ⬜ Pendiente | — |
 | P07 | Motor de integración numérica | ⬜ Pendiente | — |
 | P08 | Laboratorio de álgebra lineal | ⬜ Pendiente | — |
@@ -217,3 +217,4 @@ Medir éxito por comprensión y demostración matemática, resolución de proble
 | Fecha | Decisión |
 |---|---|
 | 2026-12-28 | Se establece el roadmap de 40 proyectos; P01 se declara resuelto sin desarrollo por orden del propietario. Los demás quedan pendientes hasta confirmar su situación. |
+| 2026-12-28 | Por instrucción del propietario se cierran P02–P04 como resueltos, sin certificar entregables; P05 pasa a ser el siguiente recomendado. |
