@@ -8,10 +8,10 @@ Construir un instituto personal de matemáticas, investigación científica, fin
 ## Estado global
 - Total: 40 proyectos.
 - Resueltos por decisión del propietario: 4 (P01–P04; sin entregables verificados en este repositorio).
-- Pendientes: 36.
-- En curso / bloqueados / completados con entregable verificado: 0 registrados.
+- Pendientes: 35.
+- En curso: 1 (P05).
+- En revisión / bloqueados / completados con entregable verificado: 0 registrados.
 - Avance de cierre: 4/40 (10 %). No equivale a avance de implementación.
-- Siguiente recomendado: P05 — Laboratorio de funciones matemáticas.
 
 ## Cómo actualizar este documento
 Estados permitidos: Pendiente, En curso, En revisión, Bloqueado, Completado, Resuelto sin desarrollo. Editar la fila correspondiente, añadir enlace a evidencia o issue cuando exista, recalcular el resumen y registrar el cambio mediante commit. No marcar como completado sin pruebas y documentación; P01–P04 se cierran por decisión explícita del propietario; no se certifica su implementación. Los identificadores son permanentes. No hay sincronización automática con Issues.
@@ -39,7 +39,7 @@ Estados permitidos: Pendiente, En curso, En revisión, Bloqueado, Completado, Re
 
 | ID | Proyecto | Estado | Evidencia / próximo paso |
 |---|---|---|---|
-| P05 | Laboratorio de funciones matemáticas | ⬜ Pendiente | Siguiente proyecto recomendado. |
+| P05 | Laboratorio de funciones matemáticas | 🔵 En curso | El propietario dio por completado el [experimento de traslaciones](q-math/p05/01-traslaciones.ipynb). Sigue registrar y contrastar las predicciones en el [experimento de secantes y derivada](q-math/p05/02-secantes-y-derivada.ipynb), como preparación para P06. |
 | P06 | Motor de cálculo diferencial | ⬜ Pendiente | — |
 | P07 | Motor de integración numérica | ⬜ Pendiente | — |
 | P08 | Laboratorio de álgebra lineal | ⬜ Pendiente | — |
